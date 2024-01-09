@@ -71,6 +71,27 @@ Crafting pickaxeCrafting = Crafting.builder()
 
 craftingManager.createCrafting(pickaxeName, pickaxeCrafting);
 ```
+```java
+    private ItemStack createPickaxe() {
+        ItemStack pickaxe = new ItemStack(Material.DIAMOND_PICKAXE);
+
+        ItemMeta itemMeta = pickaxe.getItemMeta();
+        itemMeta.addEnchant(Enchantment.DIG_SPEED, 6, true);
+        itemMeta.addEnchant(Enchantment.DURABILITY, 4, true);
+        itemMeta.addEnchant(Enchantment.LOOT_BONUS_BLOCKS, 4, true);
+
+        itemMeta.setDisplayName(this.color("&6&lSuper Pickaxe"));
+        itemMeta.setLore(Collections.singletonList(this.color("&cThis pickaxe is super fast!")));
+
+        pickaxe.setItemMeta(itemMeta);
+
+        return pickaxe;
+    }
+
+    private String color(String toColor) {
+        return ChatColor.translateAlternateColorCodes('&', toColor);
+    }
+```
 
 ## Removing Recipe in run-time without reloading server
 ```java
