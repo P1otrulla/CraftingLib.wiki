@@ -56,6 +56,8 @@ CraftingManager craftingManager = craftingLib.getCraftingManager();
 Now, you are ready to create custom crafting recipes using the Crafting builder. The provided example demonstrates creating crafting recipe: 
 
 ```java
+CraftingManager craftingManager = [..]
+
 String pickaxeName = "super-pickaxe";
 Crafting pickaxeCrafting = Crafting.builder()
     .withMaterial(1, Material.DIAMOND_BLOCK, 3)
