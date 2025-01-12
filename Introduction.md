@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'dev.piotrulla:CraftingLib:VERSION'
+    implementation 'dev.piotrulla:craftinglib:VERSION'
 }
 ```
 
@@ -35,7 +35,7 @@ Add the following dependency to your project's pom.xml file:
 
 <dependency>
     <groupId>dev.piotrulla</groupId>
-    <artifactId>CraftingLib</artifactId>
+    <artifactId>craftinglib</artifactId>
     <version>VERSION</version>
 </dependency>
 ```
